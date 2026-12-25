@@ -1,0 +1,67 @@
+### curvature.py
+Finite-shell loss below 184/25 for lower endpoints 24/25 19/25
+Finite-shell loss below 597/100 for lower endpoints 97/100 33/40
+Neighboring-layer Hessian strictly above 24 I.
+### vertical.py
+PASS V1, lower bound 11511/100
+### far.py
+Finite vertical and horizontal sums in units of 10^-12: 49253035808771 16926448891730
+Both omitted sums bounded by 1/2. PASS
+### stacking.py
+PASS: main > 172e-6, second-layer loss < 38e-6, weighted tail < 16e-6
+PASS: energy gain per removed ABC defect > 1/10000
+### layers/certify.py
+Pure repulsion, first shell score >= 4.35
+H,t lower 0.5776 0.3072 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.69766 0.581296 3.221044
+H,t lower 0.5776 0.3072 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 4.851454 0.936846 4.8117
+H,t lower 0.65 0.3072 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.453299 0.537238 2.709464
+H,t lower 0.65 0.3072 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 4.024909 0.856225 3.018866
+H,t lower 0.676 0.3072 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.356721 0.518889 2.794389
+H,t lower 0.676 0.3072 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 3.687608 0.821504 3.390888
+H,t lower 0.676 0.317 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.250016 0.467971 2.652013
+H,t lower 0.676 0.317 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 3.425479 0.743141 3.73138
+### layers/check_distant.py
+Horizontal first ring <= 0.179688
+Horizontal other rings <= 0.012318
+Weighted horizontal bound <= 0.192005
+Weighted 60 G_4 zero mode <= 34.223245
+Weighted 60 G_4 remaining modes <= 0.274641
+Weighted vertical loss <= 34.881895
+PASS
+### layers/minimum.py
+38112 shell pairs. Gradient, both Hessian bounds and location passed.
+### layers/wide.py
+Pure repulsion, first shell score >= 4.35
+H,t lower 0.5776 0.3072 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.69766 0.581296 3.221044
+H,t lower 0.5776 0.3072 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 4.851454 0.936846 4.8117
+H,t lower 0.65 0.3072 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.453299 0.537238 2.709464
+H,t lower 0.65 0.3072 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 4.024909 0.856225 3.018866
+H,t lower 0.676 0.3072 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.356721 0.518889 2.794389
+H,t lower 0.676 0.3072 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 3.687608 0.821504 3.390888
+H,t lower 0.676 0.317 rho bound 0.6 shell 7 loss, tail loss, net (rounded for display) 1.250016 0.467971 2.652013
+H,t lower 0.676 0.317 rho bound 1.0 shell 7 loss, tail loss, net (rounded for display) 3.425479 0.743141 3.73138
+Upper interval, rho bound 3/5 mixed score > 1.65
+Upper interval, rho bound 1 mixed score > 1.65
+Upper interval, pure repulsion >= 3
+### layers/loose.py
+rho 0 to 3/5 boxes 113 depth 12 rounded down to 10 decimals -21449416897/2500000000 > -429/50
+rho 3/5 to 1 boxes 10 depth 4 rounded down to 10 decimals -85177704897/10000000000 > -429/50
+### layers/gaps.py
+Outer weight fraction <= 0.159307
+Distant loss <= 5.836087
+Nearest contribution >= 118.809491
+Other adjacent loss <= 11.555291
+Curvature margin >= 101.418114
+PASS
+### layers/shape.py
+HCP 232 shell pairs, both curvature bounds on 20 intervals.
+FCC 246 shell pairs, both curvature bounds on 20 intervals.
+Shape and profile inequalities passed.
+### layers/sums.py
+2 6 ('6.066146884549458', '6.066146884549459') ('-0.002953251711417', '-0.002953251711416')
+2 3 ('14.454897277841617', '14.454897277841618') ('-0.012191278414729', '-0.012191278414728')
+3 6 ('6.065940098272289', '6.065940098272290') ('-0.000000000000001', '0.000000000000001')
+3 3 ('14.453921043744471', '14.453921043744472') ('-0.000000000000001', '0.000000000000001')
+P 878.49691238522 HCP minus FCC lies in ('-0.0000000000000000053438', '-0.0000000000000000053426')
+P 878.49691238523 HCP minus FCC lies in ('0.0000000000000000131436', '0.0000000000000000131449')
+Stacking margins and tails passed.
